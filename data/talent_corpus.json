@@ -1,0 +1,49 @@
+{
+  "jobs": [
+    {
+      "job_id": "JD-101",
+      "title": "Senior Generative AI & Agentic Systems Engineer",
+      "company": "Vanguard AI Labs",
+      "location": "Hyderabad / Hybrid",
+      "required_skills": ["Python", "LangGraph", "RAG", "Vector Databases", "FastAPI", "LLM Evaluation"],
+      "nice_to_have": ["MCP", "ONNX Quantization", "PostgreSQL"],
+      "description": "Architect multi-agent workflows with LangGraph, state persistence, and MCP tool integrations. Build hybrid BM25 + dense vector RAG pipelines and optimize transformer inference latency."
+    },
+    {
+      "job_id": "JD-102",
+      "title": "NLP & Entity Resolution Engineer",
+      "company": "TalentGraph Systems",
+      "location": "Bengaluru / Remote",
+      "required_skills": ["Python", "NLP", "Transformers", "Entity Resolution", "Taxonomy Mapping", "PostgreSQL"],
+      "nice_to_have": ["ESCO", "ONNX Runtime", "PyTorch"],
+      "description": "Develop high-throughput resume and job description parsing pipelines, fine-tune DistilBERT/JobBERT classifiers, and normalize noisy skill mentions against ESCO taxonomies."
+    },
+    {
+      "job_id": "JD-103",
+      "title": "Distributed Data & Cloud Platform Engineer",
+      "company": "SkyScale Infrastructure",
+      "location": "Pune / Hybrid",
+      "required_skills": ["Kubernetes", "Terraform", "Apache Kafka", "Go", "AWS"],
+      "nice_to_have": ["Prometheus", "Spark"],
+      "description": "Design multi-region Kubernetes clusters, streaming Kafka ingestion pipelines, and infrastructure-as-code automation on AWS."
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "CAND-001",
+      "name": "Sai Dasari",
+      "target_role": "Generative AI & Agentic AI Engineer",
+      "experience_years": 2.5,
+      "skills": ["Python", "LangGraph", "FastAPI", "PostgreSQL", "Qdrant", "Transformers", "ONNX FP16", "Entity Resolution", "NLP", "PyTorch"],
+      "summary": "Backend and NLP engineer experienced in production JD/resume parsing, ESCO entity normalization cascades, ONNX FP16 DistilBERT quantization, and stateful LangGraph agents."
+    },
+    {
+      "candidate_id": "CAND-002",
+      "name": "Ananya Rao",
+      "target_role": "Cloud & DevOps Engineer",
+      "experience_years": 4.0,
+      "skills": ["Kubernetes", "AWS", "Terraform", "Docker", "Prometheus", "Linux"],
+      "summary": "Platform engineer specializing in multi-cluster Kubernetes orchestration, CI/CD pipelines, and observability."
+    }
+  ]
+}
